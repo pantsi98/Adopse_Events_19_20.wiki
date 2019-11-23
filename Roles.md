@@ -1,7 +1,7 @@
 * Scrum Master: 
   Παναγιώτης Τσιμπουκέλλης 
 
-*Software Engineer: 
+* Software Engineer: 
   Τζέιμς Μπαλάση
   Παναγιώτης Πελτέκη
  
