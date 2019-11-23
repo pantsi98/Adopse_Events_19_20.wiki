@@ -1,3 +1,5 @@
+[Σύντομη Περιγραφή της Εφαρμογής](https://github.com/PanChee00/Adopse_Events_19_20/wiki/%CE%A3%CF%8D%CE%BD%CF%84%CE%BF%CE%BC%CE%B7-%CF%80%CE%B5%CF%81%CE%B9%CE%B3%CF%81%CE%B1%CF%86%CE%AE-%CF%84%CE%B7%CF%82-%CE%B5%CF%86%CE%B1%CF%81%CE%BC%CE%BF%CE%B3%CE%AE%CF%82-Envent)
+
 
 * Team
   * [Roles](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Roles)  
