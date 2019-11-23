@@ -9,7 +9,8 @@
   * [Database](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Database)
 
 * Research
-
+  * [Business Model και Target Group](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Business-Model-%CE%BA%CE%B1%CE%B9-Target-Group)
+  * 
 
 
 
