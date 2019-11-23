@@ -1,7 +1,7 @@
 1Η Συνάντηση
 * Γνωριμία ομάδας και Brainstorming περί product backlog
   * 24/10/2019
-  * [λεπτομέρειες]([λεπτομέρειες](https://github.com/PanChee00/Adopse_Events_19_20/blob/master/Meetings/1%CE%B7%20%CF%83%CF%85%CE%BD%CE%AC%CE%BD%CF%84%CE%B7%CF%83%CE%B7%20-%2024_10_2019%20.pdf))
+  * [λεπτομέρειες](https://github.com/PanChee00/Adopse_Events_19_20/blob/master/Meetings/1%CE%B7%20%CF%83%CF%85%CE%BD%CE%AC%CE%BD%CF%84%CE%B7%CF%83%CE%B7%20-%2024_10_2019%20.pdf)
 
 2Η  Συνάντηση
 * Δημιουργία Product backlog και User Stories
