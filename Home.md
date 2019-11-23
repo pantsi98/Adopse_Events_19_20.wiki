@@ -1,6 +1,6 @@
 
 * Team
-  *[ROLES](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Roles)  
+  * [ROLES](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Roles)  
 * Software
 * Research
 
