@@ -7,6 +7,7 @@
 * Software
   * [Interfaces](https://github.com/PanChee00/Adopse_Events_19_20/blob/master/Meetings/intefaces.pdf)
   * [Database](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Database)
+  * [Class Diagram](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Class-Diagram)
 
 * Research
   * [Business Model και Target Group](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Business-Model-%CE%BA%CE%B1%CE%B9-Target-Group)
