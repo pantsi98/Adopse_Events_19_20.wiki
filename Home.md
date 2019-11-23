@@ -1,6 +1,6 @@
 
 * Team
-  * [ROLES](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Roles)  
+  * [Roles](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Roles)  
   * [Meetings](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Meetings)
   * [Planner and Functional Requirments](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Planner-and-Functional-Requirments)
 
