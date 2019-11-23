@@ -1,1 +1,1 @@
-![Database](https://github.com/PanChee00/Adopse_Events_19_20/blob/master/Data/db.png).
+![ER Diagram Database](https://github.com/PanChee00/Adopse_Events_19_20/blob/master/Data/db.png).
