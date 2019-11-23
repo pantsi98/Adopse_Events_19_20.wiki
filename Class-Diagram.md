@@ -1,0 +1,1 @@
+![Class Diagram](https://github.com/PanChee00/Adopse_Events_19_20/blob/master/UML/User%20Class%20Diagram.jpg)
