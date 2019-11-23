@@ -1,2 +1,2 @@
-*[Functional Requirments](https://docs.google.com/spreadsheets/d/1w2xuAseS9GNJdsW8Ks1Hm1UuDQ6Lq2u7QU-Hl0wl2aE/edit#gid=0)
+* [Functional Requirments](https://docs.google.com/spreadsheets/d/1w2xuAseS9GNJdsW8Ks1Hm1UuDQ6Lq2u7QU-Hl0wl2aE/edit#gid=0)
 * Planner στο [Trello](https://trello.com/b/KaLzwWWQ/%CE%B1%CE%B4%CE%BF%CF%80%CF%83%CE%B5-%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1-%CE%BF%CE%BC%CE%AC%CE%B4%CE%B11)
