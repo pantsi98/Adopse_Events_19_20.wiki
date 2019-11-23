@@ -10,7 +10,7 @@
 
 * Research
   * [Business Model και Target Group](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Business-Model-%CE%BA%CE%B1%CE%B9-Target-Group)
-  * 
+  * [Απαντήσεις Ερωτηματολογίου σχετικά με Target Group](https://github.com/PanChee00/Adopse_Events_19_20/wiki/%CE%91%CE%A0%CE%91%CE%9D%CE%A4%CE%89%CE%A3%CE%95%CE%99%CE%A3-%CE%95%CE%A1%CE%A9%CE%A4%CE%97%CE%9C%CE%91%CE%A4%CE%9F%CE%9B%CE%9F%CE%93%CE%8A%CE%9F%CE%A5-%CE%A3%CE%A7%CE%95%CE%A4%CE%99%CE%9A%CE%86-%CE%9C%CE%95-%CE%A4%CE%9F-TARGET-GROUP)
 
 
 
