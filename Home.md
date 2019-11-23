@@ -5,7 +5,7 @@
   * [Planner and Functional Requirments](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Planner-and-Functional-Requirments)
 
 * Software
-  * [Interfaces](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Interfaces)
+  * [Interfaces](https://github.com/PanChee00/Adopse_Events_19_20/blob/master/Meetings/intefaces.pdf)
   * [Database](https://github.com/PanChee00/Adopse_Events_19_20/wiki/Database)
 
 * Research
