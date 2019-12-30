@@ -18,5 +18,6 @@
 * UX
     * [Research UX stella](https://github.com/PanChee00/Adopse_Events_19_20/blob/master/UX/Research%20for%20Log%20in%2C%20Sign%20up%20and%20EventDescription%20UI%20(Stella%20UX).pdf)
     * [UIs Stella](https://github.com/PanChee00/Adopse_Events_19_20/blob/master/UX/UIs%20Stella.pdf)
+    * [Research UX Grillias]
 
 *  Functional Requirements ->https://docs.google.com/spreadsheets/d/1w2xuAseS9GNJdsW8Ks1Hm1UuDQ6Lq2u7QU-Hl0wl2aE/edit?usp=sharing
