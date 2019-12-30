@@ -16,6 +16,6 @@
   * [Απαντήσεις Ερωτηματολογίου σχετικά με Target Group](https://github.com/PanChee00/Adopse_Events_19_20/wiki/%CE%91%CE%A0%CE%91%CE%9D%CE%A4%CE%89%CE%A3%CE%95%CE%99%CE%A3-%CE%95%CE%A1%CE%A9%CE%A4%CE%97%CE%9C%CE%91%CE%A4%CE%9F%CE%9B%CE%9F%CE%93%CE%8A%CE%9F%CE%A5-%CE%A3%CE%A7%CE%95%CE%A4%CE%99%CE%9A%CE%86-%CE%9C%CE%95-%CE%A4%CE%9F-TARGET-GROUP)
 
 * UX
-    * [Reasearch UX stella](https://github.com/PanChee00/Adopse_Events_19_20/blob/master/UX/Research%20for%20Log%20in%2C%20Sign%20up%20and%20EventDescription%20UI%20(Stella%20UX).pdf)
+    * [Research UX stella](https://github.com/PanChee00/Adopse_Events_19_20/blob/master/UX/Research%20for%20Log%20in%2C%20Sign%20up%20and%20EventDescription%20UI%20(Stella%20UX).pdf)
 
 *  Functional Requirements ->https://docs.google.com/spreadsheets/d/1w2xuAseS9GNJdsW8Ks1Hm1UuDQ6Lq2u7QU-Hl0wl2aE/edit?usp=sharing
