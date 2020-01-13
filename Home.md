@@ -21,3 +21,5 @@
     * [Research UX grillias](https://github.com/PanChee00/Adopse_Events_19_20/blob/master/UX/UI%20reaserch%20Grillias.pdf)
 
 *  Functional Requirements ->https://docs.google.com/spreadsheets/d/1w2xuAseS9GNJdsW8Ks1Hm1UuDQ6Lq2u7QU-Hl0wl2aE/edit?usp=sharing
+
+* Presentation -> http://bit.ly/envent_pres
